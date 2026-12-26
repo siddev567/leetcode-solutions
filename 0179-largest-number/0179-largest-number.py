@@ -2,7 +2,7 @@ class Solution:
     def largestNumber(self, nums: list[int]) -> str:
         strs = [str(x) for x in nums]
 
-        def com(a: str,b: str) -> int:
+        def com(a,b):
             if a + b > b + a:
                 return -1
             elif a + b < b + a:
