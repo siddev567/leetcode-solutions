@@ -9,8 +9,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
+| [3894-traffic-signal-color](https://github.com/siddev567/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
+## Math
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/siddev567/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/siddev567/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
