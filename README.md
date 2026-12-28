@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siddev567/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/siddev567/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/siddev567/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/siddev567/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/siddev567/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
