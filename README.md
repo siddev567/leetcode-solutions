@@ -11,11 +11,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/siddev567/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [3894-traffic-signal-color](https://github.com/siddev567/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/siddev567/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
 ## Math
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/siddev567/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/siddev567/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/siddev567/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
