@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siddev567/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/siddev567/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siddev567/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddev567/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/siddev567/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/siddev567/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
 ## Math
 |  |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/siddev567/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/siddev567/leetcode-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0242-valid-anagram](https://github.com/siddev567/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddev567/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
@@ -86,5 +89,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddev567/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
