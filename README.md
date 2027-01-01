@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/siddev567/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siddev567/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0347-top-k-frequent-elements](https://github.com/siddev567/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [0875-koko-eating-bananas](https://github.com/siddev567/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0937-reorder-data-in-log-files](https://github.com/siddev567/leetcode-solutions/tree/master/0937-reorder-data-in-log-files) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddev567/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/siddev567/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siddev567/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/siddev567/leetcode-solutions/tree/master/0278-first-bad-version) |
+| [0875-koko-eating-bananas](https://github.com/siddev567/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 ## Stack
 |  |
 | ------- |
